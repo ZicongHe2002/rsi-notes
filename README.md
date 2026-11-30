@@ -51,3 +51,4 @@
 - [环境说done何时才能记成任务成功](notes/46-terminal-success-contract.md)
 - [字段数量正确为什么仍可能缺少答案](notes/47-json-field-contract.md)
 - [答案段落出现多个选项时解析器选了谁](notes/48-answer-parser-precedence.md)
+- [成功条数为何不能替代评估候选身份](notes/49-evaluation-resume-identity.md)
