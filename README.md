@@ -76,3 +76,4 @@
 - [完成顺序为何不能直接当作样本顺序](notes/71-completion-result-identity.md)
 - [每项3秒超时为何不是整轮3秒截止](notes/72-checker-timeout-scope.md)
 - [候选文本去重为何改变pass@k权重](notes/73-completion-deduplication.md)
+- [筛出符合新策略的旧日志为何仍会偏](notes/74-off-policy-support.md)
