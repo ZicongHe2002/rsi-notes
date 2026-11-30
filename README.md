@@ -50,3 +50,4 @@
 - [解析到了反馈分数为何仍不能认定评分有效](notes/45-feedback-score-parser.md)
 - [环境说done何时才能记成任务成功](notes/46-terminal-success-contract.md)
 - [字段数量正确为什么仍可能缺少答案](notes/47-json-field-contract.md)
+- [答案段落出现多个选项时解析器选了谁](notes/48-answer-parser-precedence.md)
