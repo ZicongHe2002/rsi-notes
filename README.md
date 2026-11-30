@@ -89,3 +89,4 @@
 - [每组AUC为1而汇总AUC为0.19的完整配对账本](notes/84-cross-group-auc.md)
 - [固定权重有效样本量与真实独立观察数的区别](notes/85-weight-effective-sample-size.md)
 - [组内方差很小而合并方差很大的完整账本](notes/86-pooled-variance.md)
+- [准确率同为90%而MCC不同的二元相关账本](notes/87-binary-mcc.md)
