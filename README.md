@@ -44,3 +44,4 @@
 - [摘要保留数值，为何仍可能丢决策信息](notes/38-summary-decision-information.md)
 - [测试中允许记忆更新，为何换顺序就改分](notes/39-online-evaluation-order.md)
 - [记忆规则写对了，契约漂移后为何仍失效](notes/40-memory-contract-drift.md)
+- [生成反思和下一次行动为何读到不同记忆](notes/42-reflection-context-window.md)
