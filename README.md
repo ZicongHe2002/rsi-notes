@@ -54,3 +54,4 @@
 - [成功条数为何不能替代评估候选身份](notes/49-evaluation-resume-identity.md)
 - [生成失败后减一为何没有重试同一轮](notes/50-search-generation-counter.md)
 - [一道题抛异常为何整条候选可能无分数](notes/51-worker-error-boundary.md)
+- [新代码为何可能带着旧版本的分数入档](notes/52-code-fitness-lineage.md)
