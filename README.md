@@ -45,3 +45,4 @@
 - [测试中允许记忆更新，为何换顺序就改分](notes/39-online-evaluation-order.md)
 - [记忆规则写对了，契约漂移后为何仍失效](notes/40-memory-contract-drift.md)
 - [生成反思和下一次行动为何读到不同记忆](notes/42-reflection-context-window.md)
+- [输出字典有两个候选为何不代表只尝试两次](notes/43-acronym-history-ledger.md)
