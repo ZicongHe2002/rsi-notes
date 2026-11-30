@@ -56,3 +56,4 @@
 - [一道题抛异常为何整条候选可能无分数](notes/51-worker-error-boundary.md)
 - [新代码为何可能带着旧版本的分数入档](notes/52-code-fitness-lineage.md)
 - [执行后检查一个函数为何不能提供隔离](notes/53-generated-code-validation.md)
+- [同一代理实例评多题为何要明确状态重置](notes/54-shared-agent-state.md)
