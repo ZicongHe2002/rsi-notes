@@ -86,3 +86,4 @@
 - [吞吐量为什么不能平均每请求倒数耗时](notes/81-throughput-aggregation.md)
 - [AP与PR折线面积为什么不同且需整组处理同分](notes/82-average-precision-area.md)
 - [各批次P50为什么不能恢复总体P50](notes/83-quantile-aggregation.md)
+- [每组AUC为1而汇总AUC为0.19的完整配对账本](notes/84-cross-group-auc.md)
