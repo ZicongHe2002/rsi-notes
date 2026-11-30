@@ -81,3 +81,4 @@
 - [两条95%区间重叠为何仍能支持非零差值](notes/76-difference-confidence-interval.md)
 - [四对分数全胜为什么仍可能不显著](notes/77-paired-sign-randomization.md)
 - [更换参照基线为何会翻转时延汇总排序](notes/78-geometric-baseline-invariance.md)
+- [等大的组为何不能直接平均F1得到总体值](notes/79-grouped-f1-aggregation.md)
