@@ -72,3 +72,4 @@
 - [两个入档候选为何可能只有一种程序](notes/69-duplicate-candidate-ledger.md)
 - [同一组JSON字段为何可能被读成不同答案](notes/59-json-field-order.md)
 - [四位随机ID为何不能保证代理身份唯一](notes/62-random-id-collisions.md)
+- [pass@k缺失为何不能补零或静默换子集](notes/70-pass-at-k-availability.md)
