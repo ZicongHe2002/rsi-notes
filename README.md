@@ -70,3 +70,4 @@
 - [列表切片与重复后实际评了多少题](notes/67-requested-actual-split-size.md)
 - [最后一次上下文为何不能代表累计输入量](notes/68-cumulative-context-cost.md)
 - [两个入档候选为何可能只有一种程序](notes/69-duplicate-candidate-ledger.md)
+- [同一组JSON字段为何可能被读成不同答案](notes/59-json-field-order.md)
