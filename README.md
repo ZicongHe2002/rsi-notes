@@ -42,3 +42,4 @@
 - [均值估计变准为何不消除下一次结果的波动](notes/94-mean-and-prediction-interval.md)
 - [工具版本变了，过去经验还能直接复用吗](notes/37-memory-applicability.md)
 - [摘要保留数值，为何仍可能丢决策信息](notes/38-summary-decision-information.md)
+- [测试中允许记忆更新，为何换顺序就改分](notes/39-online-evaluation-order.md)
