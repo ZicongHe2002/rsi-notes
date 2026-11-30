@@ -74,3 +74,4 @@
 - [四位随机ID为何不能保证代理身份唯一](notes/62-random-id-collisions.md)
 - [pass@k缺失为何不能补零或静默换子集](notes/70-pass-at-k-availability.md)
 - [完成顺序为何不能直接当作样本顺序](notes/71-completion-result-identity.md)
+- [每项3秒超时为何不是整轮3秒截止](notes/72-checker-timeout-scope.md)
