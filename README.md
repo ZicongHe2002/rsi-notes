@@ -59,3 +59,4 @@
 - [同一代理实例评多题为何要明确状态重置](notes/54-shared-agent-state.md)
 - [置信区间端点与文字标签为何要共用元数据](notes/55-bootstrap-level-metadata.md)
 - [固定洗牌种子为何不能控制所有随机源](notes/56-random-seed-scope.md)
+- [异质任务为何不能先平均p再算pass@k](notes/57-heterogeneous-pass-at-k.md)
