@@ -48,3 +48,4 @@
 - [输出字典有两个候选为何不代表只尝试两次](notes/43-acronym-history-ledger.md)
 - [一次行动为何可能生成四次模型输出](notes/44-retry-filter-budget.md)
 - [解析到了反馈分数为何仍不能认定评分有效](notes/45-feedback-score-parser.md)
+- [环境说done何时才能记成任务成功](notes/46-terminal-success-contract.md)
