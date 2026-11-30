@@ -43,3 +43,4 @@
 - [工具版本变了，过去经验还能直接复用吗](notes/37-memory-applicability.md)
 - [摘要保留数值，为何仍可能丢决策信息](notes/38-summary-decision-information.md)
 - [测试中允许记忆更新，为何换顺序就改分](notes/39-online-evaluation-order.md)
+- [记忆规则写对了，契约漂移后为何仍失效](notes/40-memory-contract-drift.md)
