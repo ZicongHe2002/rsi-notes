@@ -66,3 +66,4 @@
 - [模型失败补成空字段后评分还能区分什么](notes/63-query-failure-observability.md)
 - [搜索model参数为何不能代表子代理实际模型](notes/64-meta-solver-model-config.md)
 - [删除.json为什么可能同时改变输出目录](notes/65-evaluation-output-path.md)
+- [store_true默认True为何不能用命令行关闭](notes/66-concurrency-cli-switch.md)
