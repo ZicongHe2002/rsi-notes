@@ -64,3 +64,4 @@
 - [字段相同的消息为什么可能未进入提示词](notes/60-info-runtime-type.md)
 - [评价协议改变后已有fitness为何不能直接复用](notes/61-cached-fitness-protocol.md)
 - [模型失败补成空字段后评分还能区分什么](notes/63-query-failure-observability.md)
+- [搜索model参数为何不能代表子代理实际模型](notes/64-meta-solver-model-config.md)
