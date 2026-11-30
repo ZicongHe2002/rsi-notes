@@ -47,3 +47,4 @@
 - [生成反思和下一次行动为何读到不同记忆](notes/42-reflection-context-window.md)
 - [输出字典有两个候选为何不代表只尝试两次](notes/43-acronym-history-ledger.md)
 - [一次行动为何可能生成四次模型输出](notes/44-retry-filter-budget.md)
+- [解析到了反馈分数为何仍不能认定评分有效](notes/45-feedback-score-parser.md)
