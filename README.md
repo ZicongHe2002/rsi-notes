@@ -73,3 +73,4 @@
 - [同一组JSON字段为何可能被读成不同答案](notes/59-json-field-order.md)
 - [四位随机ID为何不能保证代理身份唯一](notes/62-random-id-collisions.md)
 - [pass@k缺失为何不能补零或静默换子集](notes/70-pass-at-k-availability.md)
+- [完成顺序为何不能直接当作样本顺序](notes/71-completion-result-identity.md)
