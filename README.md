@@ -78,3 +78,4 @@
 - [候选文本去重为何改变pass@k权重](notes/73-completion-deduplication.md)
 - [筛出符合新策略的旧日志为何仍会偏](notes/74-off-policy-support.md)
 - [零宽重采样区间为何不证明零失败率](notes/75-bootstrap-unseen-failure.md)
+- [两条95%区间重叠为何仍能支持非零差值](notes/76-difference-confidence-interval.md)
