@@ -61,3 +61,4 @@
 - [固定洗牌种子为何不能控制所有随机源](notes/56-random-seed-scope.md)
 - [异质任务为何不能先平均p再算pass@k](notes/57-heterogeneous-pass-at-k.md)
 - [平均准确率过半为何不能保证多数投票改善](notes/58-majority-vote-mixture.md)
+- [字段相同的消息为什么可能未进入提示词](notes/60-info-runtime-type.md)
