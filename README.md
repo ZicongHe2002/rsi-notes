@@ -84,3 +84,4 @@
 - [等大的组为何不能直接平均F1得到总体值](notes/79-grouped-f1-aggregation.md)
 - [稳定log-loss为什么不能用概率clipping代替](notes/80-log-loss-clipping.md)
 - [吞吐量为什么不能平均每请求倒数耗时](notes/81-throughput-aggregation.md)
+- [AP与PR折线面积为什么不同且需整组处理同分](notes/82-average-precision-area.md)
