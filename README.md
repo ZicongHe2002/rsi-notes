@@ -68,3 +68,4 @@
 - [删除.json为什么可能同时改变输出目录](notes/65-evaluation-output-path.md)
 - [store_true默认True为何不能用命令行关闭](notes/66-concurrency-cli-switch.md)
 - [列表切片与重复后实际评了多少题](notes/67-requested-actual-split-size.md)
+- [最后一次上下文为何不能代表累计输入量](notes/68-cumulative-context-cost.md)
